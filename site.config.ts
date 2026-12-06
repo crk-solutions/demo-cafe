@@ -15,7 +15,7 @@ const siteConfig: SiteConfig = {
   type: "cafe", // "restaurant" | "cafe" | "salon"
   name: "Brew & Bloom Café",
   tagline: "Specialty coffee, fresh bakes & a calm corner to work",
-  url: "https://brew-and-bloom.vercel.app",
+  url: "https://demo-cafe-taupe.vercel.app",
   locality: "DHA Phase 6, Karachi",
 
   colors: {
