@@ -159,6 +159,6 @@ export type SiteConfig = {
   /** Banner in the footer for demo sites. Leave out for real clients. */
   demoNotice?: string;
 
-  /** Show "Website by CRK Solutions" in the footer. */
+  /** Show "Website by CRK Solutions — 0339 2766707" (links to CRK WhatsApp) in the footer. */
   credit: boolean;
 };
